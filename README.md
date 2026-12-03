@@ -100,3 +100,5 @@ https://www.digitalspeed.online/all-articles/how-to-create-cicd-pipeline-with-je
 https://medium.com/@willie191998/creating-a-cicd-pipeline-using-jenkins-on-aws-ec2-monitoring-using-prometheus-and-grafana-6df4c8bdf5ed
 
 https://dev.to/wiley19/creating-a-cicd-pipeline-using-jenkins-on-aws-ec2-monitoring-using-prometheus-and-grafana-2p7
+
+updated by while learning Git workflow
