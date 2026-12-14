@@ -23,3 +23,5 @@ jobs:
 
       - name: Run tests
         run: yarn test
+        env:
+          SQLITE_DB_LOCATION: /tmp/todos/todo.db
